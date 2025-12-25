@@ -94,6 +94,7 @@ class _NewItemState extends State<NewItem> {
               children: [
                 TextButton(onPressed: onReset, child: const Text('Reset')),
                 ElevatedButton(
+                  // onPressed: onAdd,
                   onPressed: onAdd,
                   child: const Text('Add Item'),
                 ),
